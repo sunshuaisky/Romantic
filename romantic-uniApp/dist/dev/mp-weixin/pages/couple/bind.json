@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "情侣绑定",
+  "usingComponents": {
+    "wd-button": "../../node-modules/wot-design-uni/components/wd-button/wd-button"
+  }
+}

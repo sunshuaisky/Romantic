@@ -1,0 +1,88 @@
+<style>
+  .direction-grid { display:grid; grid-template-columns:repeat(3,minmax(250px,1fr)); gap:24px; margin-top:24px; }
+  .direction { cursor:pointer; border:2px solid transparent; border-radius:28px; padding:14px; background:#fffdfa; box-shadow:0 18px 50px rgba(114,65,68,.12); transition:.2s ease; }
+  .direction:hover { transform:translateY(-3px); border-color:#f2a1b0; }
+  .phone { position:relative; width:100%; aspect-ratio:430/932; overflow:hidden; border-radius:30px; background:linear-gradient(180deg,#fff8ef,#fffdf9 55%,#ffefd9); color:#613c42; font-family:"PingFang SC","Microsoft YaHei",sans-serif; }
+  .phone:before,.phone:after { content:""; position:absolute; border-radius:50%; filter:blur(2px); }
+  .phone:before { width:170px;height:170px;left:-70px;top:-50px;background:#ffe3ea99; }
+  .phone:after { width:210px;height:210px;right:-90px;bottom:-60px;background:#fff0c288; }
+  .screen { position:relative; z-index:2; height:100%; box-sizing:border-box; padding:11% 8%; display:flex; flex-direction:column; }
+  .heart { margin:6% auto 0; width:21%; aspect-ratio:1; border-radius:50%; display:grid; place-items:center; color:white; font-size:clamp(28px,4vw,48px); background:linear-gradient(135deg,#e95572,#ff8fa3); box-shadow:0 0 0 14px #ffe3eacc,0 0 0 29px #ffe3ea55,0 18px 35px #e9557244; }
+  .title { margin-top:11%; text-align:center; font-size:clamp(19px,2.5vw,30px); font-weight:900; }
+  .sub { text-align:center; margin-top:2%; color:#825b61; font-size:clamp(10px,1.2vw,14px); font-weight:600; }
+  .form { margin-top:14%; display:grid; gap:10px; }
+  .field { height:48px; border:1px solid #efd6c8; border-radius:16px; background:#fffefa; display:flex; align-items:center; padding:0 16px; box-shadow:0 10px 26px #9a58481a; color:#a98272; font-size:12px; }
+  .field b { color:#e95572; margin-right:12px; }
+  .field span { margin-left:auto; color:#c93455; font-weight:800; }
+  .login { height:48px; border-radius:24px; display:grid; place-items:center; margin-top:15px; background:linear-gradient(135deg,#e95572,#ff8fa3); color:white; font-weight:900; box-shadow:0 14px 28px #e9557244; }
+  .legal { margin-top:auto; text-align:center; color:#a98272; font-size:10px; padding-bottom:2%; }
+  .hero-copy .heart { margin-top:3%; }
+  .hero-copy .title { text-align:left; font-size:clamp(24px,3vw,36px); line-height:1.12; margin-top:13%; }
+  .hero-copy .sub { text-align:left; line-height:1.6; }
+  .hero-copy .form { margin-top:10%; }
+  .card-form .heart { margin-top:2%; }
+  .card-form .title { margin-top:8%; }
+  .form-card { margin-top:10%; padding:18px; border:1px solid #efd6c8; border-radius:28px; background:#fffefae8; box-shadow:0 18px 40px #9a584824; }
+  .form-card .form { margin-top:0; }
+  .tag { display:inline-flex; align-self:center; margin-top:10%; padding:7px 14px; border-radius:18px; background:#fff0c2; color:#855a08; font-size:10px; font-weight:800; }
+  .caption { padding:16px 6px 5px; }
+  .caption h3 { margin:0 0 6px; color:#613c42; }
+  .caption p { margin:0; color:#825b61; font-size:13px; line-height:1.5; }
+  @media(max-width:900px){.direction-grid{grid-template-columns:1fr;}.phone{max-width:340px;margin:auto;}}
+</style>
+
+<h2>登录页视觉方向</h2>
+<p class="subtitle">三个方案都沿用现有设计系统，并保留当前 Flutter 登录页的功能。点击你偏好的方向。</p>
+<div class="direction-grid">
+  <div class="direction" data-choice="a" onclick="toggleSelect(this)">
+    <div class="phone">
+      <div class="screen">
+        <div class="heart">♥</div>
+        <div class="title">情侣专属空间</div>
+        <div class="sub">登录后开启你们的甜蜜之旅</div>
+        <div class="form">
+          <div class="field"><b>◉</b>请输入手机号</div>
+          <div class="field"><b>⌁</b>请输入验证码<span>获取验证码</span></div>
+          <div class="login">登录</div>
+        </div>
+        <div class="legal">登录即代表同意服务协议与隐私政策</div>
+      </div>
+    </div>
+    <div class="caption"><h3>A. 忠于现有实现</h3><p>居中、直接、与当前 Flutter 页面最接近，补图后不会引入视觉分歧。</p></div>
+  </div>
+  <div class="direction" data-choice="b" onclick="toggleSelect(this)">
+    <div class="phone">
+      <div class="screen hero-copy">
+        <div class="heart">♥</div>
+        <div class="title">把喜欢，<br>认真收藏。</div>
+        <div class="sub">任务、积分与愿望礼物<br>都只属于你们两个人。</div>
+        <div class="form">
+          <div class="field"><b>◉</b>请输入手机号</div>
+          <div class="field"><b>⌁</b>请输入验证码<span>获取</span></div>
+          <div class="login">进入情侣空间</div>
+        </div>
+        <div class="legal">登录即代表同意服务协议与隐私政策</div>
+      </div>
+    </div>
+    <div class="caption"><h3>B. 品牌叙事优先</h3><p>用大标题强化产品情绪，辨识度更高，但与当前实现文案存在差异。</p></div>
+  </div>
+  <div class="direction" data-choice="c" onclick="toggleSelect(this)">
+    <div class="phone">
+      <div class="screen card-form">
+        <div class="heart">♥</div>
+        <div class="tag">只属于两个人的小世界</div>
+        <div class="title">欢迎回来</div>
+        <div class="sub">继续记录你们的甜蜜日常</div>
+        <div class="form-card">
+          <div class="form">
+            <div class="field"><b>◉</b>请输入手机号</div>
+            <div class="field"><b>⌁</b>请输入验证码<span>获取</span></div>
+            <div class="login">登录</div>
+          </div>
+        </div>
+        <div class="legal">登录即代表同意服务协议与隐私政策</div>
+      </div>
+    </div>
+    <div class="caption"><h3>C. 聚焦表单卡片</h3><p>输入区域更集中、更像正式登录流程，但整体卡片密度略高。</p></div>
+  </div>
+</div>

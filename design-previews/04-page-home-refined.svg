@@ -1,0 +1,77 @@
+<svg width="430" height="932" viewBox="0 0 430 932" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFF8EF"/>
+      <stop offset="0.55" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#FFEFD9"/>
+    </linearGradient>
+    <linearGradient id="primary" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E95572"/>
+      <stop offset="1" stop-color="#FF8FA3"/>
+    </linearGradient>
+    <filter id="shadow" x="-18%" y="-18%" width="136%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#9A5848" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .nav { font: 800 17px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .eyebrow { font: 700 13px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .title { font: 900 30px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .h2 { font: 900 19px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .label { font: 800 15px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .body { font: 600 14px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .muted { font: 600 12px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #A98272; }
+      .chip { font: 800 12px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .button { font: 900 15px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .num { font: 900 34px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .tiny { font: 800 10px "PingFang SC", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+  <rect width="430" height="932" rx="36" fill="#2E2526"/><rect x="12" y="12" width="406" height="908" rx="32" fill="url(#bg)"/>
+  <circle cx="58" cy="92" r="94" fill="#FFE3EA" opacity="0.58"/>
+  <circle cx="372" cy="160" r="92" fill="#DAF6ED" opacity="0.66"/>
+  <circle cx="350" cy="812" r="132" fill="#FFF0C2" opacity="0.44"/>
+  
+  <text x="215" y="74" text-anchor="middle" class="nav">首页</text>
+  
+    <text x="34" y="112" class="eyebrow">今天也要把喜欢说出来</text>
+    <text x="34" y="150" class="title">情侣专属空间</text>
+    <rect x="300" y="118" width="74" height="30" rx="15" fill="#FFE3EA" stroke="#C93455" stroke-opacity="0.18"/><text x="337" y="138" text-anchor="middle" class="chip" fill="#C93455">已绑定</text>
+    <g filter="url(#shadow)"><rect x="34" y="178" width="362" height="214" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/>
+      <circle cx="118" cy="250" r="42" fill="#FFE3EA"/><circle cx="118" cy="250" r="34" fill="#FFC7AA"/><text x="118" y="259" text-anchor="middle" class="h2" fill="#FFFDF9">我</text>
+      <circle cx="312" cy="250" r="42" fill="#DDECFF"/><circle cx="312" cy="250" r="34" fill="#79B8F2"/><text x="312" y="259" text-anchor="middle" class="h2" fill="#FFFDF9">TA</text>
+      <path d="M215 258.68 C199.8 246.52 197.52 235.88 205.12 231.32 C210.06 228.28 214.24 230.56 215 235.12 C215.76 230.56 221.08 228.28 225.64 231.32 C233.24 236.26 230.57999999999998 246.9 215 258.68Z" fill="#E95572"/>
+      <text x="54" y="333" class="muted">在一起</text><text x="54" y="367" class="num">128</text><text x="122" y="367" class="label">天</text>
+      <rect x="242" y="320" width="122" height="44" rx="22" fill="#FFF0C2" stroke="#F5B84B" stroke-opacity="0.22"/>
+      <circle cx="268" cy="341" r="7.6" stroke="#F5B84B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M268 336.6v8.8M265.6 338.6h4.8" stroke="#F5B84B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="286" y="348" class="label">260 积分</text>
+    </g>
+    <g filter="url(#shadow)"><rect x="34" y="420" width="362" height="104" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/>
+      <rect x="58" y="449" width="46" height="46" rx="17" fill="#DAF6ED" stroke="#72C9AD" stroke-opacity="0.12"/><path d="M74 467h14M74 472h14M74 477h14" stroke="#72C9AD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M84 465l4 4 7-8" stroke="#72C9AD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="120" y="466" class="label">3 件待处理</text><text x="120" y="493" class="muted">任务确认、礼物定价和兑换请求</text>
+      <path d="M361.2 465.4l5.6000000000000005 5.6000000000000005-5.6000000000000005 5.6000000000000005" stroke="#A98272" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <text x="34" y="578" class="h2">今天的小任务</text>
+    <g filter="url(#shadow)"><rect x="34" y="604" width="362" height="88" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/>
+      <rect x="58" y="625" width="46" height="46" rx="17" fill="#FFE3EA" stroke="#E95572" stroke-opacity="0.12"/><path d="M81 655.92 C72.2 648.88 70.88 642.72 75.28 640.08 C78.14 638.32 80.56 639.64 81 642.28 C81.44 639.64 84.52 638.32 87.16 640.08 C91.56 642.94 90.02 649.1 81 655.92Z" fill="#E95572"/>
+      <text x="120" y="644" class="label">给 TA 发一句夸夸</text><text x="120" y="670" class="muted">完成后 +10 蜂蜜积分</text>
+      <rect x="304" y="633" width="58" height="30" rx="15" fill="#FFF0C2" stroke="#855A08" stroke-opacity="0.18"/><text x="333" y="653" text-anchor="middle" class="chip" fill="#855A08">+10</text>
+    </g>
+    <text x="34" y="740" class="h2">愿望礼物</text>
+    <g filter="url(#shadow)"><rect x="34" y="766" width="362" height="74" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/>
+      <rect x="58" y="780" width="46" height="46" rx="17" fill="#DDECFF" stroke="#79B8F2" stroke-opacity="0.12"/><rect x="73" y="800" width="16" height="15" rx="4" stroke="#79B8F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M81 800v15M73 803h16M81 800c-7-6-10-8-12-5-3 5 6 6 12 5zM81 800c7-6 10-8 12-5 3 5-6 6-12 5z" stroke="#79B8F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="120" y="799" class="label">周末甜品券</text><text x="120" y="823" class="muted">还差 40 积分可兑换</text>
+    </g>
+  
+  <g>
+    <rect x="48" y="858" width="334" height="52" rx="26" fill="#FFFDF9" stroke="#EFD6C8"/>
+    <circle cx="90" cy="884" r="20" fill="url(#primary)"/>
+      <path d="M90 891.2 C82 884.8 80.8 879.2 84.8 876.8 C87.4 875.2 89.6 876.4 90 878.8 C90.4 876.4 93.2 875.2 95.6 876.8 C99.6 879.4 98.2 885 90 891.2Z" fill="#FFFDF9"/>
+      <text x="90" y="914" text-anchor="middle" class="tiny" fill="#C93455">首页</text><circle cx="173" cy="884" r="20" fill="#FFF8EF"/>
+      <path d="M167 880h12M167 884h12M167 888h12" stroke="#A98272" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M175 878l4 4 7-8" stroke="#A98272" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="173" y="914" text-anchor="middle" class="tiny" fill="#A98272">任务</text><circle cx="256" cy="884" r="20" fill="#FFF8EF"/>
+      <rect x="249" y="882" width="14" height="13" rx="4" stroke="#A98272" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M256 882v13M249 884h14M256 882c-7-6-10-8-12-5-3 5 6 6 12 5zM256 882c7-6 10-8 12-5 3 5-6 6-12 5z" stroke="#A98272" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="256" y="914" text-anchor="middle" class="tiny" fill="#A98272">礼物</text><circle cx="339" cy="884" r="20" fill="#FFF8EF"/>
+      <circle cx="339" cy="881.2" r="3.5999999999999996" stroke="#A98272" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M332.6 891.2c3-10 9-15 16-15s13 5 16 15" stroke="#A98272" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="339" y="914" text-anchor="middle" class="tiny" fill="#A98272">我的</text>
+  </g>
+</svg>

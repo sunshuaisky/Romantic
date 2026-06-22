@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "添加礼物",
+  "usingComponents": {
+    "wd-input": "../../node-modules/wot-design-uni/components/wd-input/wd-input",
+    "wd-textarea": "../../node-modules/wot-design-uni/components/wd-textarea/wd-textarea",
+    "wd-button": "../../node-modules/wot-design-uni/components/wd-button/wd-button"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "首页",
+  "usingComponents": {
+    "wd-button": "../../node-modules/wot-design-uni/components/wd-button/wd-button",
+    "wd-popup": "../../node-modules/wot-design-uni/components/wd-popup/wd-popup"
+  }
+}

@@ -1,0 +1,46 @@
+<svg width="430" height="932" viewBox="0 0 430 932" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFF8EF"/>
+      <stop offset="0.55" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#FFEFD9"/>
+    </linearGradient>
+    <linearGradient id="primary" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E95572"/>
+      <stop offset="1" stop-color="#FF8FA3"/>
+    </linearGradient>
+    <filter id="shadow" x="-18%" y="-18%" width="136%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#9A5848" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .nav { font: 800 17px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .eyebrow { font: 700 13px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .title { font: 900 30px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .h2 { font: 900 19px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .label { font: 800 15px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .body { font: 600 14px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .muted { font: 600 12px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #A98272; }
+      .chip { font: 800 12px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .button { font: 900 15px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .num { font: 900 34px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .tiny { font: 800 10px "PingFang SC", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+  <rect width="430" height="932" rx="36" fill="#2E2526"/><rect x="12" y="12" width="406" height="908" rx="32" fill="url(#bg)"/>
+  <circle cx="58" cy="92" r="94" fill="#FFE3EA" opacity="0.58"/>
+  <circle cx="372" cy="160" r="92" fill="#DAF6ED" opacity="0.66"/>
+  <circle cx="350" cy="812" r="132" fill="#FFF0C2" opacity="0.44"/>
+  <path d="M34 58l-10 10 10 10" stroke="#613C42" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="215" y="74" text-anchor="middle" class="nav">添加礼物</text>
+  
+    <text x="34" y="112" class="eyebrow">把一个小愿望放进礼物柜</text>
+    <text x="34" y="150" class="title">添加礼物</text>
+    <g filter="url(#shadow)"><rect x="34" y="182" width="362" height="118" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><rect x="58" y="210" width="72" height="72" rx="24" fill="#FFE3EA" stroke="#E95572" stroke-opacity="0.12"/><path d="M94 239v14M87 246h14" stroke="#E95572" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="150" y="232" class="label">上传礼物图片</text><text x="150" y="260" class="muted">建议正方形，画面清楚</text></g>
+    <g filter="url(#shadow)"><rect x="34" y="324" width="362" height="82" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><text x="58" y="358" class="muted">礼物名称</text><text x="58" y="386" class="label">周末甜品券</text></g>
+    <g filter="url(#shadow)"><rect x="34" y="426" width="362" height="116" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><text x="58" y="460" class="muted">描述</text><text x="58" y="490" class="body">写下兑换后会发生什么，别让 TA 猜。</text></g>
+    <g filter="url(#shadow)"><rect x="34" y="562" width="362" height="86" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><rect x="58" y="582" width="46" height="46" rx="17" fill="#DDECFF" stroke="#79B8F2" stroke-opacity="0.12"/><rect x="73" y="602" width="16" height="15" rx="4" stroke="#79B8F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M81 602v15M73 605h16M81 602c-7-6-10-8-12-5-3 5 6 6 12 5zM81 602c7-6 10-8 12-5 3 5-6 6-12 5z" stroke="#79B8F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="120" y="600" class="label">库存数量</text><text x="120" y="626" class="muted">1 件</text><path d="M361.2 598.4l5.6000000000000005 5.6000000000000005-5.6000000000000005 5.6000000000000005" stroke="#A98272" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <rect x="34" y="790" width="362" height="48" rx="24" fill="url(#primary)" stroke="none" stroke-opacity="0"/><text x="215" y="820" text-anchor="middle" class="button" fill="#FFFDF9">保存礼物</text>
+  
+  
+</svg>

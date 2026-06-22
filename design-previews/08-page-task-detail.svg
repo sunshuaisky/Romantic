@@ -1,0 +1,49 @@
+<svg width="430" height="932" viewBox="0 0 430 932" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFF8EF"/>
+      <stop offset="0.55" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#FFEFD9"/>
+    </linearGradient>
+    <linearGradient id="primary" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E95572"/>
+      <stop offset="1" stop-color="#FF8FA3"/>
+    </linearGradient>
+    <filter id="shadow" x="-18%" y="-18%" width="136%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#9A5848" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .nav { font: 800 17px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .eyebrow { font: 700 13px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .title { font: 900 30px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .h2 { font: 900 19px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .label { font: 800 15px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .body { font: 600 14px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .muted { font: 600 12px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #A98272; }
+      .chip { font: 800 12px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .button { font: 900 15px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .num { font: 900 34px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .tiny { font: 800 10px "PingFang SC", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+  <rect width="430" height="932" rx="36" fill="#2E2526"/><rect x="12" y="12" width="406" height="908" rx="32" fill="url(#bg)"/>
+  <circle cx="58" cy="92" r="94" fill="#FFE3EA" opacity="0.58"/>
+  <circle cx="372" cy="160" r="92" fill="#DAF6ED" opacity="0.66"/>
+  <circle cx="350" cy="812" r="132" fill="#FFF0C2" opacity="0.44"/>
+  <path d="M34 58l-10 10 10 10" stroke="#613C42" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="215" y="74" text-anchor="middle" class="nav">任务详情</text>
+  
+    <g filter="url(#shadow)"><rect x="34" y="112" width="362" height="220" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/>
+      <rect x="58" y="138" width="74" height="30" rx="15" fill="#FFE3EA" stroke="#C93455" stroke-opacity="0.18"/><text x="95" y="158" text-anchor="middle" class="chip" fill="#C93455">待完成</text>
+      <text x="58" y="196" class="title">今晚一起散步 20 分钟</text>
+      <text x="58" y="236" class="body">完成后拍一张路边小花或夜景，作为今天的纪念。</text>
+      <rect x="58" y="276" width="92" height="30" rx="15" fill="#FFF0C2" stroke="#855A08" stroke-opacity="0.18"/><text x="104" y="296" text-anchor="middle" class="chip" fill="#855A08">+20 积分</text>
+      <rect x="166" y="276" width="84" height="30" rx="15" fill="#DDECFF" stroke="#3D74A7" stroke-opacity="0.18"/><text x="208" y="296" text-anchor="middle" class="chip" fill="#3D74A7">21:30 前</text>
+    </g>
+    <g filter="url(#shadow)"><rect x="34" y="362" width="362" height="104" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><rect x="58" y="390" width="46" height="46" rx="17" fill="#FFE3EA" stroke="#E95572" stroke-opacity="0.12"/><circle cx="81" cy="409.92" r="3.96" stroke="#E95572" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M73.96 420.92c3-10 9-15 16-15s13 5 16 15" stroke="#E95572" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="120" y="408" class="label">发布人</text><text x="120" y="434" class="muted">TA · 今天 10:42</text></g>
+    <g filter="url(#shadow)"><rect x="34" y="494" width="362" height="146" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><text x="58" y="534" class="h2">完成凭证</text><rect x="58" y="556" width="306" height="54" rx="20" fill="#FFF8EF" stroke="#EFD6C8"/><text x="82" y="590" class="muted">添加文字或图片说明</text><path d="M341 577v8M337 581h8" stroke="#A98272" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <rect x="34" y="790" width="362" height="48" rx="24" fill="url(#primary)" stroke="none" stroke-opacity="0"/><text x="215" y="820" text-anchor="middle" class="button" fill="#FFFDF9">标记完成</text>
+  
+  
+</svg>

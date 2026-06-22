@@ -1,0 +1,46 @@
+<svg width="430" height="932" viewBox="0 0 430 932" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFF8EF"/>
+      <stop offset="0.55" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#FFEFD9"/>
+    </linearGradient>
+    <linearGradient id="primary" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E95572"/>
+      <stop offset="1" stop-color="#FF8FA3"/>
+    </linearGradient>
+    <filter id="shadow" x="-18%" y="-18%" width="136%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#9A5848" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .nav { font: 800 17px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .eyebrow { font: 700 13px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .title { font: 900 30px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .h2 { font: 900 19px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .label { font: 800 15px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .body { font: 600 14px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .muted { font: 600 12px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #A98272; }
+      .chip { font: 800 12px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .button { font: 900 15px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .num { font: 900 34px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .tiny { font: 800 10px "PingFang SC", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+  <rect width="430" height="932" rx="36" fill="#2E2526"/><rect x="12" y="12" width="406" height="908" rx="32" fill="url(#bg)"/>
+  <circle cx="58" cy="92" r="94" fill="#FFE3EA" opacity="0.58"/>
+  <circle cx="372" cy="160" r="92" fill="#DAF6ED" opacity="0.66"/>
+  <circle cx="350" cy="812" r="132" fill="#FFF0C2" opacity="0.44"/>
+  <path d="M34 58l-10 10 10 10" stroke="#613C42" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="215" y="74" text-anchor="middle" class="nav">创建任务</text>
+  
+    <text x="34" y="112" class="eyebrow">设定一个小小的甜蜜挑战</text>
+    <text x="34" y="150" class="title">新建任务</text>
+    <g filter="url(#shadow)"><rect x="34" y="182" width="362" height="92" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><text x="58" y="218" class="muted">任务名称</text><text x="58" y="250" class="label">一起做晚饭</text><path d="M355 238l5-1 11-11c2-2 5 1 3 3L360 237z" stroke="#A98272" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <g filter="url(#shadow)"><rect x="34" y="294" width="362" height="128" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><text x="58" y="330" class="muted">任务说明</text><text x="58" y="362" class="body">写清楚完成条件，TA 会更容易行动。</text><text x="58" y="392" class="muted">最多 120 字</text></g>
+    <g filter="url(#shadow)"><rect x="34" y="442" width="362" height="86" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><rect x="58" y="462" width="46" height="46" rx="17" fill="#FFF0C2" stroke="#F5B84B" stroke-opacity="0.12"/><circle cx="81" cy="485" r="8.36" stroke="#F5B84B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M81 480.16v9.68M78.36 482.36h5.279999999999999" stroke="#F5B84B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="120" y="480" class="label">奖励积分</text><text x="120" y="506" class="muted">建议 10 到 50 分</text><text x="330" y="493" class="num">20</text></g>
+    <g filter="url(#shadow)"><rect x="34" y="548" width="362" height="86" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><rect x="58" y="568" width="46" height="46" rx="17" fill="#DDECFF" stroke="#79B8F2" stroke-opacity="0.12"/><rect x="73" y="585" width="16" height="16" rx="5" stroke="#79B8F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M77 583v6M85 583v6M73 592h16" stroke="#79B8F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="120" y="586" class="label">截止时间</text><text x="120" y="612" class="muted">今晚 21:30</text><path d="M361.2 584.4l5.6000000000000005 5.6000000000000005-5.6000000000000005 5.6000000000000005" stroke="#A98272" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <rect x="34" y="790" width="362" height="48" rx="24" fill="url(#primary)" stroke="none" stroke-opacity="0"/><text x="215" y="820" text-anchor="middle" class="button" fill="#FFFDF9">保存任务</text>
+  
+  
+</svg>

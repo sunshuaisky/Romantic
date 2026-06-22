@@ -1,0 +1,52 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/about/about",
+    "pages/couple/bind",
+    "pages/gift/create",
+    "pages/gift/exchanges",
+    "pages/gift/gift",
+    "pages/me/me",
+    "pages/task/create",
+    "pages/task/detail",
+    "pages/task/task"
+  ],
+  "subPackages": [],
+  "window": {
+    "navigationStyle": "default",
+    "navigationBarTitleText": "Romantic",
+    "navigationBarBackgroundColor": "#FFF1F2",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FFF1F2"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#BE185D",
+    "selectedColor": "#E11D48",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "text": "首页",
+        "pagePath": "pages/index/index"
+      },
+      {
+        "text": "任务",
+        "pagePath": "pages/task/task"
+      },
+      {
+        "text": "礼物",
+        "pagePath": "pages/gift/gift"
+      },
+      {
+        "text": "我的",
+        "pagePath": "pages/me/me"
+      }
+    ]
+  },
+  "lazyCodeLoading": "requiredComponents",
+  "usingComponents": {
+    "global-ku-root": "/App.ku",
+    "layout-default-uni": "/layouts/default"
+  }
+}

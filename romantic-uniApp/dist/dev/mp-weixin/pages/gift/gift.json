@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "礼物商城",
+  "usingComponents": {
+    "wd-button": "../../node-modules/wot-design-uni/components/wd-button/wd-button",
+    "wd-slider": "../../node-modules/wot-design-uni/components/wd-slider/wd-slider",
+    "wd-popup": "../../node-modules/wot-design-uni/components/wd-popup/wd-popup"
+  }
+}

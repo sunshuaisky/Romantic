@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "创建任务",
+  "usingComponents": {
+    "wd-input": "../../node-modules/wot-design-uni/components/wd-input/wd-input",
+    "wd-textarea": "../../node-modules/wot-design-uni/components/wd-textarea/wd-textarea",
+    "wd-slider": "../../node-modules/wot-design-uni/components/wd-slider/wd-slider",
+    "wd-button": "../../node-modules/wot-design-uni/components/wd-button/wd-button"
+  }
+}

@@ -1,0 +1,58 @@
+<svg width="430" height="932" viewBox="0 0 430 932" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFF8EF"/>
+      <stop offset="0.55" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#FFEFD9"/>
+    </linearGradient>
+    <linearGradient id="primary" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E95572"/>
+      <stop offset="1" stop-color="#FF8FA3"/>
+    </linearGradient>
+    <filter id="shadow" x="-18%" y="-18%" width="136%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#9A5848" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .nav { font: 800 17px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .eyebrow { font: 700 13px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .title { font: 900 30px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .h2 { font: 900 19px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .label { font: 800 15px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .body { font: 600 14px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .muted { font: 600 12px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #A98272; }
+      .chip { font: 800 12px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .button { font: 900 15px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .num { font: 900 34px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .tiny { font: 800 10px "PingFang SC", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+  <rect width="430" height="932" rx="36" fill="#2E2526"/><rect x="12" y="12" width="406" height="908" rx="32" fill="url(#bg)"/>
+  <circle cx="58" cy="92" r="94" fill="#FFE3EA" opacity="0.58"/>
+  <circle cx="372" cy="160" r="92" fill="#DAF6ED" opacity="0.66"/>
+  <circle cx="350" cy="812" r="132" fill="#FFF0C2" opacity="0.44"/>
+  <path d="M34 58l-10 10 10 10" stroke="#613C42" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="215" y="74" text-anchor="middle" class="nav">情侣绑定</text>
+  
+    <text x="34" y="112" class="eyebrow">只需要一步，把两个人连在一起</text>
+    <text x="34" y="150" class="title">邀请或接受邀请</text>
+    <rect x="34" y="178" width="362" height="58" rx="29" fill="#FFFEFA" stroke="#EFD6C8"/>
+    <rect x="42" y="186" width="173" height="42" rx="21" fill="url(#primary)"/>
+    <text x="128" y="212" text-anchor="middle" class="button" fill="#FFFDF9">邀请对方</text>
+    <text x="306" y="212" text-anchor="middle" class="button" fill="#A98272">接受邀请</text>
+    <g filter="url(#shadow)"><rect x="54" y="270" width="322" height="226" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/>
+      <circle cx="215" cy="330" r="38" fill="#FFE3EA"/><path d="M200 330l31-16-11.52 31-4.32-12.24-13.68-4.32z" stroke="#E95572" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="215" y="392" text-anchor="middle" class="h2">生成 6 位邀请码</text>
+      <text x="215" y="420" text-anchor="middle" class="body">分享给 TA，有效期到今晚 23:59</text>
+      <rect x="96" y="448" width="238" height="48" rx="24" fill="url(#primary)" stroke="none" stroke-opacity="0"/><text x="215" y="478" text-anchor="middle" class="button" fill="#FFFDF9">生成邀请码</text>
+    </g>
+    <g filter="url(#shadow)"><rect x="54" y="530" width="322" height="176" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/>
+      <text x="86" y="572" class="label">邀请码</text>
+      <rect x="86" y="594" width="30" height="42" rx="12" fill="#FFF8EF" stroke="#E4BCAE"/><text x="101" y="622" text-anchor="middle" class="label">R</text><rect x="124" y="594" width="30" height="42" rx="12" fill="#FFF8EF" stroke="#E4BCAE"/><text x="139" y="622" text-anchor="middle" class="label">O</text><rect x="162" y="594" width="30" height="42" rx="12" fill="#FFF8EF" stroke="#E4BCAE"/><text x="177" y="622" text-anchor="middle" class="label">M</text><rect x="200" y="594" width="30" height="42" rx="12" fill="#FFF8EF" stroke="#E4BCAE"/><text x="215" y="622" text-anchor="middle" class="label">2</text><rect x="238" y="594" width="30" height="42" rx="12" fill="#FFF8EF" stroke="#E4BCAE"/><text x="253" y="622" text-anchor="middle" class="label">6</text><rect x="276" y="594" width="30" height="42" rx="12" fill="#FFF8EF" stroke="#E4BCAE"/><text x="291" y="622" text-anchor="middle" class="label">K</text>
+      <rect x="86" y="654" width="112" height="48" rx="24" fill="#FFE3EA" stroke="#E95572" stroke-opacity="0.18"/><text x="142" y="684" text-anchor="middle" class="button" fill="#C93455">复制</text>
+      <rect x="214" y="654" width="112" height="48" rx="24" fill="url(#primary)" stroke="none" stroke-opacity="0"/><text x="270" y="684" text-anchor="middle" class="button" fill="#FFFDF9">分享</text>
+    </g>
+    <text x="54" y="760" class="muted">接受邀请状态下，输入框会自动跳到下一格。</text>
+  
+  
+</svg>

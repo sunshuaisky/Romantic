@@ -1,0 +1,44 @@
+<svg width="430" height="932" viewBox="0 0 430 932" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFF8EF"/>
+      <stop offset="0.55" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#FFEFD9"/>
+    </linearGradient>
+    <linearGradient id="primary" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E95572"/>
+      <stop offset="1" stop-color="#FF8FA3"/>
+    </linearGradient>
+    <filter id="shadow" x="-18%" y="-18%" width="136%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#9A5848" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .nav { font: 800 17px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .eyebrow { font: 700 13px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .title { font: 900 30px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .h2 { font: 900 19px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .label { font: 800 15px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .body { font: 600 14px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .muted { font: 600 12px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #A98272; }
+      .chip { font: 800 12px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .button { font: 900 15px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .num { font: 900 34px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .tiny { font: 800 10px "PingFang SC", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+  <rect width="430" height="932" rx="36" fill="#2E2526"/><rect x="12" y="12" width="406" height="908" rx="32" fill="url(#bg)"/>
+  <circle cx="58" cy="92" r="94" fill="#FFE3EA" opacity="0.58"/>
+  <circle cx="372" cy="160" r="92" fill="#DAF6ED" opacity="0.66"/>
+  <circle cx="350" cy="812" r="132" fill="#FFF0C2" opacity="0.44"/>
+  <path d="M34 58l-10 10 10 10" stroke="#613C42" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="215" y="74" text-anchor="middle" class="nav">礼物详情</text>
+  
+    <g filter="url(#shadow)"><rect x="34" y="112" width="362" height="248" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><rect x="58" y="138" width="314" height="128" rx="28" fill="#FFE3D1" stroke="#EFD6C8"/><rect x="191" y="182" width="48" height="47" rx="4" stroke="#E95572" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M215 182v47M191 201h48M215 182c-7-6-10-8-12-5-3 5 6 6 12 5zM215 182c7-6 10-8 12-5 3 5-6 6-12 5z" stroke="#E95572" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="58" y="306" class="title">周末甜品券</text><text x="58" y="334" class="body">兑换后一起去选一家新甜品店。</text></g>
+    <g filter="url(#shadow)"><rect x="34" y="388" width="362" height="94" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><rect x="58" y="412" width="46" height="46" rx="17" fill="#FFF0C2" stroke="#F5B84B" stroke-opacity="0.12"/><circle cx="81" cy="435" r="8.36" stroke="#F5B84B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M81 430.16v9.68M78.36 432.36h5.279999999999999" stroke="#F5B84B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="120" y="430" class="label">兑换价格</text><text x="120" y="456" class="muted">你当前有 260 积分</text><text x="316" y="444" class="num">120</text></g>
+    <g filter="url(#shadow)"><rect x="34" y="506" width="362" height="92" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><rect x="58" y="530" width="46" height="46" rx="17" fill="#DDECFF" stroke="#79B8F2" stroke-opacity="0.12"/><rect x="73" y="550" width="16" height="15" rx="4" stroke="#79B8F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M81 550v15M73 553h16M81 550c-7-6-10-8-12-5-3 5 6 6 12 5zM81 550c7-6 10-8 12-5 3 5-6 6-12 5z" stroke="#79B8F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="120" y="548" class="label">库存</text><text x="120" y="574" class="muted">剩余 2 件 · 每次最多 1 件</text></g>
+    <g filter="url(#shadow)"><rect x="34" y="626" width="362" height="86" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><text x="58" y="660" class="label">待确认兑换</text><text x="58" y="686" class="muted">TA 提交了 1 个兑换请求</text><rect x="292" y="645" width="80" height="48" rx="24" fill="#FFE3EA" stroke="#E95572" stroke-opacity="0.18"/><text x="332" y="675" text-anchor="middle" class="button" fill="#C93455">确认</text></g>
+    <rect x="34" y="790" width="362" height="48" rx="24" fill="url(#primary)" stroke="none" stroke-opacity="0"/><text x="215" y="820" text-anchor="middle" class="button" fill="#FFFDF9">立即兑换</text>
+  
+  
+</svg>

@@ -1,0 +1,45 @@
+<svg width="430" height="932" viewBox="0 0 430 932" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFF8EF"/>
+      <stop offset="0.55" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#FFEFD9"/>
+    </linearGradient>
+    <linearGradient id="primary" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E95572"/>
+      <stop offset="1" stop-color="#FF8FA3"/>
+    </linearGradient>
+    <filter id="shadow" x="-18%" y="-18%" width="136%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#9A5848" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .nav { font: 800 17px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .eyebrow { font: 700 13px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .title { font: 900 30px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .h2 { font: 900 19px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .label { font: 800 15px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .body { font: 600 14px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #825B61; }
+      .muted { font: 600 12px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #A98272; }
+      .chip { font: 800 12px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .button { font: 900 15px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .num { font: 900 34px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #613C42; }
+      .tiny { font: 800 10px "PingFang SC", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+  <rect width="430" height="932" rx="36" fill="#2E2526"/><rect x="12" y="12" width="406" height="908" rx="32" fill="url(#bg)"/>
+  <circle cx="58" cy="92" r="94" fill="#FFE3EA" opacity="0.58"/>
+  <circle cx="372" cy="160" r="92" fill="#DAF6ED" opacity="0.66"/>
+  <circle cx="350" cy="812" r="132" fill="#FFF0C2" opacity="0.44"/>
+  <path d="M34 58l-10 10 10 10" stroke="#613C42" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="215" y="74" text-anchor="middle" class="nav">兑换记录</text>
+  
+    <text x="34" y="112" class="eyebrow">每一次兑换都保留一条小记录</text>
+    <text x="34" y="150" class="title">兑换记录</text>
+    <g filter="url(#shadow)"><rect x="34" y="178" width="362" height="70" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><rect x="48" y="192" width="86" height="42" rx="21" fill="url(#primary)"/><text x="91" y="218" text-anchor="middle" class="button" fill="#FFFDF9">全部</text><text x="196" y="218" text-anchor="middle" class="button" fill="#A98272">待确认</text><text x="306" y="218" text-anchor="middle" class="button" fill="#A98272">已完成</text></g>
+    <g filter="url(#shadow)"><rect x="34" y="284" width="362" height="114" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><rect x="58" y="310" width="46" height="46" rx="17" fill="#FFE3EA" stroke="#E95572" stroke-opacity="0.12"/><rect x="73" y="330" width="16" height="15" rx="4" stroke="#E95572" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M81 330v15M73 333h16M81 330c-7-6-10-8-12-5-3 5 6 6 12 5zM81 330c7-6 10-8 12-5 3 5-6 6-12 5z" stroke="#E95572" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="120" y="328" class="label">周末电影</text><text x="120" y="354" class="muted">今天 18:20 · 等待确认</text><rect x="286" y="322" width="78" height="30" rx="15" fill="#DDECFF" stroke="#3D74A7" stroke-opacity="0.18"/><text x="325" y="342" text-anchor="middle" class="chip" fill="#3D74A7">待确认</text></g>
+    <g filter="url(#shadow)"><rect x="34" y="422" width="362" height="114" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><rect x="58" y="448" width="46" height="46" rx="17" fill="#DAF6ED" stroke="#72C9AD" stroke-opacity="0.12"/><path d="M74 472.1l4.84 4.84 11-12.100000000000001" stroke="#72C9AD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="120" y="466" class="label">奶茶兑换券</text><text x="120" y="492" class="muted">昨天 20:12 · 已确认</text><rect x="292" y="460" width="74" height="30" rx="15" fill="#DAF6ED" stroke="#2F755F" stroke-opacity="0.18"/><text x="329" y="480" text-anchor="middle" class="chip" fill="#2F755F">已完成</text></g>
+    <g filter="url(#shadow)"><rect x="34" y="560" width="362" height="114" rx="30" fill="#FFFEFA" stroke="#EFD6C8"/><rect x="58" y="586" width="46" height="46" rx="17" fill="#FFE0E3" stroke="#D94758" stroke-opacity="0.12"/><path d="M76 604l10 10M86 604l-10 10" stroke="#D94758" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="120" y="604" class="label">夜宵券</text><text x="120" y="630" class="muted">5 月 20 日 · 已取消</text><rect x="304" y="598" width="58" height="30" rx="15" fill="#FFE0E3" stroke="#D94758" stroke-opacity="0.18"/><text x="333" y="618" text-anchor="middle" class="chip" fill="#D94758">取消</text></g>
+  
+  
+</svg>

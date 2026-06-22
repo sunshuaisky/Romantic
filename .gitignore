@@ -1,0 +1,27 @@
+# Dependencies
+romantic-uniApp/node_modules/
+
+# Build output
+romantic-flutter/build/
+romantic-flutter/.dart_tool/
+romantic-flutter/android/.gradle/
+romantic-flutter/android/app/build/
+romantic-flutter/ios/Pods/
+romantic-flutter/ios/.symlinks/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter
+romantic-flutter/.flutter-plugins
+romantic-flutter/.flutter-plugins-dependencies
+romantic-flutter/.packages
+
+# Env
+romantic-uniApp/env/
